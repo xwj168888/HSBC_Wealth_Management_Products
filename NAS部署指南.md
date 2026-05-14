@@ -13,7 +13,7 @@
 
 ```bash
 # 在 NAS 上（SSH 登录或通过 File Station）
-git clone <你的仓库地址> /volume1/docker/hsbc-products/
+git clone https://github.com/xwj168888/HSBC_Wealth_Management_Products.git /volume1/docker/hsbc-products/
 cd /volume1/docker/hsbc-products/
 ```
 
